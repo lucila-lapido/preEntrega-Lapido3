@@ -1,0 +1,11 @@
+@mixin flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}

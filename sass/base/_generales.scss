@@ -1,0 +1,9 @@
+// variables
+@use "../utilities/variables" as *;
+
+// contenedor
+.contenedor {
+    width: 90%;
+    max-width: $ancho-max;
+    margin: 0 auto;
+}

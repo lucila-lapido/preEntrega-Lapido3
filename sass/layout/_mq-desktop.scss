@@ -1,0 +1,26 @@
+@media (min-width: 1024px) {
+    .contenedor {
+        max-width: 1400px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+
+    .productos .lista-productos,
+    .catalogo .lista-productos {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .productos .producto,
+    .catalogo .producto {
+        width: 30%;
+        flex: 0 0 30%;
+    }
+}

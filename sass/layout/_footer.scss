@@ -1,0 +1,30 @@
+// variables
+@use "../utilities/variables" as *;
+
+/* footer */
+.footer {
+    background-color: $color-negro;
+    padding: 30px 0;
+    text-align: center;
+
+    p {
+        color: $color-gris;
+        margin-bottom: 15px;
+    }
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    a {
+        color: $color-blanco;
+        text-decoration: none;
+        transition: 0.3s;
+
+        &:hover {
+            color: $color-secundario;
+        }
+    }
+}

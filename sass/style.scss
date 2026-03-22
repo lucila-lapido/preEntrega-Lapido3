@@ -1,0 +1,17 @@
+// reset
+@use "base/reset";
+
+// generales
+@use "base/generales";
+
+// layout
+@use "layout/footer";
+
+// páginas
+@use "pages/home";
+@use "pages/catalogo";
+@use "pages/contacto";
+
+// media queries
+@use "layout/mq-tablet";
+@use "layout/mq-desktop";
